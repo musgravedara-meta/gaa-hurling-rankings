@@ -4,8 +4,8 @@ Ideas for later, roughly in order. Move items to "Done" with a date when they sh
 
 ## Setup
 
-- [ ] Install Git and put the project under version control
-- [ ] Create a GitHub repository and publish `site/` with GitHub Pages (free hosting)
+- [x] Install Git and put the project under version control
+- [x] Create a GitHub repository and publish `site/` with GitHub Pages: https://musgravedara-meta.github.io/gaa-hurling-rankings/
 - [ ] Choose a site name and, optionally, a custom domain
 
 ## Content and data
@@ -28,3 +28,4 @@ Ideas for later, roughly in order. Move items to "Done" with a date when they sh
 - [x] 2026-12-07: National League results and championship-based tiers
 - [x] 2026-12-07: Game-importance weights and full methodology write-up
 - [x] 2026-12-08: Project reorganised into site/, docs/, tools/
+- [x] 2026-12-08: On GitHub (musgravedara-meta/gaa-hurling-rankings) and live on GitHub Pages
