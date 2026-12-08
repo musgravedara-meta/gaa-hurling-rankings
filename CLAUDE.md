@@ -1,4 +1,6 @@
-# Hurling Elo Rankings
+# The Sliotar Index
+
+Site name: **The Sliotar Index**. Live at https://musgravedara-meta.github.io/gaa-hurling-rankings/ (GitHub repository musgravedara-meta/gaa-hurling-rankings). No custom domain yet.
 
 A static website ranking inter-county hurling teams with an Elo rating system. Ratings are recalculated in the browser from a results file each time the page loads. There's no backend, build step or database.
 

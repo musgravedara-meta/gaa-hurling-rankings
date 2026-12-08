@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hurling Elo Rankings</title>
-<meta name="claude:search" content="Inter-county hurling power rankings calculated with an Elo rating system from championship, Joe McDonagh Cup and National Hurling League results. Shows a ranked league table with county jersey colours, a rating history chart across seasons, a head-to-head match predictor and a list of results with the rating points each game moved. Similar to football Elo club rankings.">
+<title>The Sliotar Index: hurling Elo rankings</title>
+<meta name="description" content="The Sliotar Index ranks every inter-county hurling team with an Elo rating system, updated after each championship and league game.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23f3efe4' stroke='%230f2a1d' stroke-width='2'/%3E%3Cpath d='M7 8c5 4 5 12 0 16M25 8c-5 4-5 12 0 16' fill='none' stroke='%230f2a1d' stroke-width='2'/%3E%3C/svg%3E">
+<meta name="claude:search" content="The Sliotar Index: inter-county hurling power rankings calculated with an Elo rating system from championship, Joe McDonagh Cup and National Hurling League results. Shows a ranked league table with county jersey colours, a rating history chart across seasons, a head-to-head match predictor and a list of results with the rating points each game moved. Similar to football Elo club rankings.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
@@ -12,6 +14,7 @@
 <body>
 <header class="band">
   <div class="wrap">
+    <p class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#f3efe4" stroke="#0f2a1d" stroke-width="2"/><path d="M7 8c5 4 5 12 0 16M25 8c-5 4-5 12 0 16" fill="none" stroke="#0f2a1d" stroke-width="2"/></svg>The Sliotar Index</p>
     <h1 id="title">Inter-county hurling Elo rankings</h1>
     <p id="sub">Every county's rating is rebuilt from match results, so each game moves the table.</p>
     <div class="figs" id="figs"></div>
@@ -86,7 +89,7 @@
   </div>
 </section>
 
-<footer class="band"><div class="wrap">Results from Wikipedia's championship, Joe McDonagh Cup and National Hurling League (Divisions 1 and 2) pages, 2022 to 2026. An unofficial project, not affiliated with the GAA.</div></footer>
+<footer class="band"><div class="wrap">Results from Wikipedia's championship, Joe McDonagh Cup and National Hurling League (Divisions 1 and 2) pages, 2022 to 2026. The Sliotar Index is an unofficial project, not affiliated with the GAA.</div></footer>
 
 <script src="js/elo.js"></script>
 <script src="js/app.js"></script>

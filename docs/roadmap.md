@@ -6,7 +6,8 @@ Ideas for later, roughly in order. Move items to "Done" with a date when they sh
 
 - [x] Install Git and put the project under version control
 - [x] Create a GitHub repository and publish `site/` with GitHub Pages: https://musgravedara-meta.github.io/gaa-hurling-rankings/
-- [ ] Choose a site name and, optionally, a custom domain
+- [x] Choose a site name: The Sliotar Index
+- [ ] Custom domain (later). Ideas: sliotarindex.com / sliotarindex.ie. Steps: buy it, add it under Settings → Pages → Custom domain, set the DNS records, then tick Enforce HTTPS
 
 ## Content and data
 

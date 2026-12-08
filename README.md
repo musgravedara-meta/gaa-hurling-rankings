@@ -1,4 +1,6 @@
-# Hurling Elo Rankings
+# The Sliotar Index
+
+Live at **https://musgravedara-meta.github.io/gaa-hurling-rankings/**
 
 Power rankings for inter-county hurling, calculated with an Elo rating system from every Liam MacCarthy, Joe McDonagh Cup and National Hurling League (Divisions 1 and 2) result since 2022.
 
@@ -27,7 +29,7 @@ Power rankings for inter-county hurling, calculated with an Elo rating system fr
    powershell -ExecutionPolicy Bypass -File tools\serve.ps1
    ```
    then open http://localhost:8765 (Ctrl+C stops the server).
-4. Publish the `site/` folder.
+4. Commit and push to GitHub. The site republishes itself within a couple of minutes (check the repository's Actions tab for a green tick).
 
 Or just ask Claude: "add this weekend's results". The rules it follows are in `CLAUDE.md`.
 
