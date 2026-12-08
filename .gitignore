@@ -1,0 +1,13 @@
+# Personal Claude Code settings (shared project settings stay in .claude/)
+.claude/settings.local.json
+
+# Editor and OS clutter
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Scratch files
+*.tmp
+*.log

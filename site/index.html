@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hurling Elo Rankings</title>
+<meta name="claude:search" content="Inter-county hurling power rankings calculated with an Elo rating system from championship, Joe McDonagh Cup and National Hurling League results. Shows a ranked league table with county jersey colours, a rating history chart across seasons, a head-to-head match predictor and a list of results with the rating points each game moved. Similar to football Elo club rankings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <h1 id="title">Inter-county hurling Elo rankings</h1>
+    <p id="sub">Every county's rating is rebuilt from match results, so each game moves the table.</p>
+    <div class="figs" id="figs"></div>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap">
+    <div id="err"></div>
+    <div class="main">
+      <section aria-labelledby="h-rank">
+        <h2 id="h-rank">Power rankings</h2>
+        <table id="rank"><thead><tr><th>#</th><th>County</th><th class="r">Rating</th><th class="r" id="chgHead">Season</th><th class="r hide-s" id="recHead">W-D-L</th></tr></thead><tbody></tbody></table>
+        <p class="hint">Select a county to trace it on the chart and list its games.</p>
+      </section>
+      <section aria-labelledby="h-chart">
+        <h2 id="h-chart">Rating history</h2>
+        <div class="fig" id="fig"><svg id="chart" role="img" aria-label="Elo rating of each county over time"></svg></div>
+        <p class="hint" id="chartHint">Coloured lines: current top six. Steps between seasons are the winter pull toward the average.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap tools">
+    <div class="panel">
+      <h2>Who would win?</h2>
+      <div class="row">
+        <div><label for="pa">County A</label><select id="pa"></select></div>
+        <div><label for="pb">County B</label><select id="pb"></select></div>
+        <div><label for="pv">Venue</label><select id="pv"><option value="neutral">Neutral</option><option value="a">At A's ground</option><option value="b">At B's ground</option></select></div>
+      </div>
+      <div class="prob" id="prob"></div>
+      <p class="hint" id="probNote"></p>
+    </div>
+    <div class="panel">
+      <h2>Try a result</h2>
+      <p class="hint">Add a game to see how the table would move. It stays in this browser tab only; to make it permanent, add the row below to <code>data/results.csv</code>.</p>
+      <form id="add">
+        <div class="row">
+          <div><label for="ah">Home</label><select id="ah"></select></div>
+          <div><label for="ahs">Score</label><input id="ahs" placeholder="1-22" required pattern="\d+-\d+"></div>
+        </div>
+        <div class="row">
+          <div><label for="aa">Away</label><select id="aa"></select></div>
+          <div><label for="aas">Score</label><input id="aas" placeholder="0-24" required pattern="\d+-\d+"></div>
+        </div>
+        <div class="row">
+          <div><label for="ac">Competition</label><select id="ac"><option>NHL Div 1A</option><option>NHL Div 1B</option><option>NHL Div 2A</option><option>Munster SHC</option><option>Leinster SHC</option><option>All-Ireland SHC</option><option>Joe McDonagh Cup</option></select></div>
+          <div><label for="an">Venue</label><select id="an"><option value="false">Home ground</option><option value="true">Neutral</option></select></div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap"><button type="submit">Add result</button><button type="button" class="ghost" id="undo">Remove added results</button></div>
+      </form>
+      <div id="csvOut" hidden><pre id="csvRow"></pre><button type="button" class="ghost" id="copy">Copy CSV row</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="h-res">Results and rating swings</h2>
+    <div class="seasons" id="seasons" role="group" aria-label="Season"></div>
+    <div class="scroll"><table class="res"><thead><tr><th>Date</th><th class="hide-s">Competition</th><th>Match</th><th class="r">Swing</th><th class="r hide-s">Pre-match chance</th></tr></thead><tbody id="results"></tbody></table></div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+  <div class="wrap">
+    <h2>How the ratings work</h2>
+    <div class="method" id="method"></div>
+  </div>
+</section>
+
+<footer class="band"><div class="wrap">Results from Wikipedia's championship, Joe McDonagh Cup and National Hurling League (Divisions 1 and 2) pages, 2022 to 2026. An unofficial project, not affiliated with the GAA.</div></footer>
+
+<script src="js/elo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

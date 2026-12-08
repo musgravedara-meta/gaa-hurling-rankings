@@ -1,0 +1,22 @@
+{
+  "_about": "County display details. jersey = main shirt colour, band = hoop colour, line = colour used on the chart (must be readable on white and dark backgrounds).",
+  "Antrim":    { "jersey": "#f6b50f", "band": "#ffffff", "line": "#d89a00" },
+  "Carlow":    { "jersey": "#c8102e", "band": "#00843d", "line": "#c8102e" },
+  "Clare":     { "jersey": "#f7c600", "band": "#1f4fa0", "line": "#c9a000" },
+  "Cork":      { "jersey": "#d0021b", "band": "#ffffff", "line": "#d0021b" },
+  "Down":      { "jersey": "#c8102e", "band": "#111111", "line": "#c8102e" },
+  "Dublin":    { "jersey": "#6cace4", "band": "#0b1f4b", "line": "#4f97d6" },
+  "Galway":    { "jersey": "#7a1f3d", "band": "#ffffff", "line": "#a3365c" },
+  "Kerry":     { "jersey": "#00703c", "band": "#f2c300", "line": "#2e8a50" },
+  "Kildare":   { "jersey": "#ffffff", "band": "#9aa0a6", "line": "#8a9096" },
+  "Kilkenny":  { "jersey": "#111111", "band": "#f2a900", "line": "#d9a000" },
+  "Laois":     { "jersey": "#0b4ea2", "band": "#ffffff", "line": "#3a72c0" },
+  "Limerick":  { "jersey": "#00843d", "band": "#ffffff", "line": "#109a50" },
+  "London":    { "jersey": "#00843d", "band": "#ffffff", "line": "#2e8a50" },
+  "Meath":     { "jersey": "#00843d", "band": "#f5c400", "line": "#2e8a50" },
+  "Offaly":    { "jersey": "#00843d", "band": "#f5c400", "line": "#3a9a4a" },
+  "Tipperary": { "jersey": "#0b3d91", "band": "#f5c400", "line": "#2d62c8" },
+  "Waterford": { "jersey": "#ffffff", "band": "#1d5aa6", "line": "#4d86c9" },
+  "Westmeath": { "jersey": "#7a1f3d", "band": "#ffffff", "line": "#8c3350" },
+  "Wexford":   { "jersey": "#5b2a86", "band": "#f2c300", "line": "#7b4bb0" }
+}
